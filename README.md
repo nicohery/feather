@@ -15,8 +15,8 @@ No `custom.css`, no `custom.js`: every override is compiled into the main bundle
 
 ## ⚠️ Requirements
 
-- PrestaShop **9.1.x**.
-- Hummingbird **2.x** present in `themes/hummingbird` (ships with PrestaShop 9.1 via composer — clone it if missing).
+- PrestaShop **9.x**.
+- Hummingbird **2.x** present in `themes/hummingbird` (ships with PrestaShop 9 via composer — clone it if missing).
 - Node.js **v20.x** or above.
 
 ## 📑 Table of Contents
